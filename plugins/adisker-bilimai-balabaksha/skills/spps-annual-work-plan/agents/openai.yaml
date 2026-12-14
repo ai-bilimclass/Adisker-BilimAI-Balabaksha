@@ -1,0 +1,8 @@
+interface:
+  display_name: "ППҚҚ жылдық жоспары / План СППС"
+  short_description: "ППҚҚ жылдық жоспарын әзірлеу / Планирование работы СППС"
+  icon_small: "assets/logo.png"
+  icon_large: "assets/logo.png"
+  default_prompt: "Фактілік штат пен топ саны бойынша ППҚҚ жылдық жоспарын қазақ тілінде құрастыр."
+
+

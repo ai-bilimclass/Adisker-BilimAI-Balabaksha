@@ -1,0 +1,8 @@
+interface:
+  display_name: "Әдіскер циклограммасы / Циклограмма методиста"
+  short_description: "Циклограмма әзірлеу / Разработка циклограммы"
+  icon_small: "assets/logo.png"
+  icon_large: "assets/logo.png"
+  default_prompt: "Оқу жылына арналған әдіскер циклограммасын ұйым деректері бойынша қазақ тілінде әзірле."
+
+

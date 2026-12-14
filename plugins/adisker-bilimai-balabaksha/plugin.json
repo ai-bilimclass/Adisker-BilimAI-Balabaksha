@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "adisker-bilimai-balabaksha",
+  "version": "0.2.2",
+  "description": "Әдіскерге арналған көмекші: мектепке дейінгі ұйымның циклограммасын, педагогтің кәсіби құзыреттер картасын, ұйым қызметін бағалау дескрипторларын және ППҚҚ жылдық жоспарын әзірлейді.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Adisker BilimAI Balabaksha",
+        "shortDescription": "МДҰ әдіскеріне арналған жоспарлау және бағалау көмекшісі",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}

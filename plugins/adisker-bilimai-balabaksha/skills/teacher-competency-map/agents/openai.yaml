@@ -1,0 +1,8 @@
+interface:
+  display_name: "Құзыреттер картасы / Карта компетенций"
+  short_description: "Педагог құзыреттерін бағалау / Оценка компетенций педагога"
+  icon_small: "assets/logo.png"
+  icon_large: "assets/logo.png"
+  default_prompt: "Иесіздендірілген бақылаулар негізінде педагог құзыреттер картасын жаса."
+
+
